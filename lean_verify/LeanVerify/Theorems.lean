@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms glenn_t_seaborg_ai_curve_price_nonzero
+#print axioms glenn_t_seaborg_ai_unauthorized_disburse_rejected
+#print axioms glenn_t_seaborg_ai_over_reserve_disburse_rejected
+#print axioms glenn_t_seaborg_ai_disburse_conserves_reserve
+end LeanVerify
